@@ -1,0 +1,17 @@
+{
+  "id": "ag-icons",
+  "title": "AG Иконки",
+  "version": "1.0",
+  "compatibility": {
+    "verified": "14"
+  },
+  "description": "Модуль с разнообразными иконками в высоком разрешении для умений и прочего.",
+  "authors": [
+    {
+      "name": "Adventure Guys",
+      "url": "https://boosty.to/omar0275",
+      "flags": {}
+    }
+  ],
+  "flags": {}
+}
