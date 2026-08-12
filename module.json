@@ -1,11 +1,12 @@
 {
   "id": "ag-icons",
   "title": "AG Иконки",
-  "version": "1.0",
+  "version": "26.5",
   "compatibility": {
-    "verified": "14"
+    "verified": "14",
+    "minimum": "14"
   },
-  "description": "Модуль с разнообразными иконками в высоком разрешении для умений и прочего.",
+  "description": "<p>Модуль с разнообразными иконками в высоком разрешении для умений, заклинаний и прочего.</p>",
   "authors": [
     {
       "name": "Adventure Guys",
@@ -13,5 +14,7 @@
       "flags": {}
     }
   ],
+  "download": "https://fs.adventureguys.club/s/bm3w64YCdz99G5n/download",
+  "manifest": "https://fs.adventureguys.club/s/tHA4yZo42W3NaNt/download",
   "flags": {}
 }
